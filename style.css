@@ -1,0 +1,180 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    background: #fbf5ee;
+    color: #29201b;
+    font: 1rem/1.6 Arial, sans-serif;
+}
+
+header {
+    padding: 2.25rem 1rem;
+    background: #a13223;
+    color: #fff;
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+    font-size: clamp(2rem, 5vw, 3rem);
+}
+
+main {
+    flex: 1;
+    width: min(100% - 2rem, 72rem);
+    margin: 2rem auto 3rem;
+}
+
+.search-box {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    grid-template-rows: auto auto;
+    align-items: end;
+    gap: 0.5rem 1rem;
+    padding: 1.25rem;
+    border: 1px solid #e0cfc2;
+    border-radius: 0.75rem;
+    background: #fff;
+}
+
+label {
+    font-weight: bold;
+}
+
+label[for="searchBox"] {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+label[for="resultLimit"] {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+input {
+    width: 100%;
+    min-width: 0;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid #8e776b;
+    border-radius: 0.4rem;
+    font: inherit;
+}
+
+#searchBox {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+#resultLimit {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+.search-box button {
+    grid-column: 3;
+    grid-row: 2;
+}
+
+button {
+    min-height: 2.75rem;
+    padding: 0.6rem 1.25rem;
+    border: 0;
+    border-radius: 0.4rem;
+    background: #a13223;
+    color: #fff;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #802619;
+}
+
+:focus-visible {
+    outline: 3px solid #215a87;
+    outline-offset: 3px;
+}
+
+h2 {
+    margin: 2rem 0 0.25rem;
+}
+
+#searchStatus {
+    min-height: 1.6em;
+    margin: 0 0 1rem;
+    color: #60473a;
+}
+
+#displayArea {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+    align-items: start;
+    gap: 1.25rem;
+}
+
+.innerStyle {
+    max-width: 40rem;
+    padding: 1.25rem;
+    border: 1px solid #e0cfc2;
+    border-radius: 0.75rem;
+    background: #fff;
+    overflow-wrap: anywhere;
+}
+
+.innerStyle h3 {
+    margin: 0 0 0.75rem;
+    font-size: 1.35rem;
+    line-height: 1.2;
+}
+
+.innerStyle img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 0.5rem;
+    background: #fbf5ee;
+}
+
+.meal-details {
+    color: #60473a;
+}
+
+.innerStyle h4 {
+    margin-bottom: 0.35rem;
+}
+
+.instructions {
+    margin: 0;
+    white-space: pre-wrap;
+}
+
+#showAll {
+    margin-top: 1.25rem;
+}
+
+footer {
+    padding: 1rem;
+    background: #29201b;
+    color: #fff;
+    text-align: center;
+}
+
+@media (max-width: 42rem) {
+    .search-box {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-box label[for="resultLimit"],
+    .search-box button {
+        margin-top: 0.5rem;
+    }
+}
