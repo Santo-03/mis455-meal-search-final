@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meal Finder</title>
+</head>
+<body>
+    <header>
+        <h1>Meal Finder</h1>
+    </header>
+
+    <main>
+        <form id="searchForm" class="search-box">
+            <label for="searchBox">Meal name</label>
+            <input type="search" id="searchBox" name="meal" required>
+            <label for="resultLimit">How many results should be displayed?</label>
+            <input type="number" id="resultLimit" name="limit" min="1" step="1" value="2" required>
+            <button type="submit">Search</button>
+        </form>
+
+        <section aria-labelledby="resultsHeading">
+            <h2 id="resultsHeading">Meal Results</h2>
+            <div id="displayArea"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>MIS455 · Web Applications and Internet</p>
+    </footer>
+</body>
+</html>
