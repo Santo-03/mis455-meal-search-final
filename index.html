@@ -13,7 +13,7 @@
     <main>
         <form id="searchForm" class="search-box">
             <label for="searchBox">Meal name</label>
-            <input type="search" id="searchBox" name="meal" required>
+            <input type="search" id="searchBox" name="meal" placeholder="Enter meal name" required>
             <label for="resultLimit">How many results should be displayed?</label>
             <input type="number" id="resultLimit" name="limit" min="1" step="1" value="2" required>
             <button type="submit">Search</button>
@@ -21,12 +21,15 @@
 
         <section aria-labelledby="resultsHeading">
             <h2 id="resultsHeading">Meal Results</h2>
+            <p id="searchStatus" role="status"></p>
             <div id="displayArea"></div>
+            <button id="showAll" type="button" hidden>SHOW ALL</button>
         </section>
     </main>
 
     <footer>
         <p>MIS455 · Web Applications and Internet</p>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>
